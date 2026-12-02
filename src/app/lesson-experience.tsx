@@ -1,6 +1,8 @@
 "use client";
 
 import { useEffect, useRef, useState, type CSSProperties, type RefObject } from "react";
+import Link from "next/link";
+import { BrandMark } from "./brand-mark";
 import {
   chapterSections,
   ncertSource,
@@ -13,21 +15,21 @@ const storyStages = [
     name: "A farmer grows wheat",
     sector: "Primary",
     kind: "field",
-    color: "#47734F",
+    color: "#287A4E",
     note: "A crop is grown from natural resources.",
   },
   {
     name: "A factory makes biscuits",
     sector: "Secondary",
     kind: "factory",
-    color: "#B85F45",
+    color: "#BF3D52",
     note: "Wheat is processed into a finished good.",
   },
   {
     name: "A shopkeeper sells them",
     sector: "Services",
     kind: "shop",
-    color: "#456E8A",
+    color: "#246B98",
     note: "Trade brings the product to the customer.",
   },
   {
@@ -69,15 +71,6 @@ function useRevealOnScroll(ref: RefObject<HTMLDivElement | null>) {
   return isRevealed;
 }
 
-function BrandMark() {
-  return (
-    <svg aria-hidden="true" viewBox="0 0 36 36" className="brand-mark">
-      <path d="M7 25C8 12 16 6 29 7c0 12-6 21-19 22" fill="none" stroke="currentColor" strokeWidth="2" />
-      <path d="M10 28c5-7 10-11 17-16M17 20l-1-7m-1 13 8 1" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
-    </svg>
-  );
-}
-
 function StageIllustration({ kind }: { kind: (typeof storyStages)[number]["kind"] }) {
   if (kind === "field") {
     return (
@@ -85,10 +78,10 @@ function StageIllustration({ kind }: { kind: (typeof storyStages)[number]["kind"
         <circle cx="174" cy="31" r="13" fill="#D9A94F" />
         <path d="M0 104c41-21 73-25 111-8 39 17 74 9 109-8v72H0z" fill="#E5D9B4" />
         <path d="M0 124c41-20 73-21 111-5 39 16 74 8 109-7v48H0z" fill="#AFC398" />
-        <path d="M16 150h190M25 137h180M41 124h162" fill="none" stroke="#47734F" strokeWidth="2" opacity=".7" />
-        <path d="M89 119V62m0 22-13-13m13 26 15-15M124 119V50m0 24-12-12m12 27 13-15" fill="none" stroke="#47734F" strokeWidth="4" strokeLinecap="round" />
+        <path d="M16 150h190M25 137h180M41 124h162" fill="none" stroke="#287A4E" strokeWidth="2" opacity=".7" />
+        <path d="M89 119V62m0 22-13-13m13 26 15-15M124 119V50m0 24-12-12m12 27 13-15" fill="none" stroke="#287A4E" strokeWidth="4" strokeLinecap="round" />
         <path d="M89 64c-10-6-12-14-10-20 8 2 12 8 10 20Zm0 10c10-7 13-14 11-21-9 3-13 9-11 21Zm35-25c-10-5-12-13-9-19 8 2 11 8 9 19Zm0 10c9-7 12-13 9-20-8 3-11 9-9 20Z" fill="#D8B85A" />
-        <path d="M50 110c-2-14 7-25 21-28l8 13-4 18" fill="#C68A2E" />
+        <path d="M50 110c-2-14 7-25 21-28l8 13-4 18" fill="#C87016" />
         <circle cx="70" cy="78" r="9" fill="#9A6240" />
         <path d="M60 77c2-9 15-12 21-5l-2 4H60Z" fill="#E3C47B" />
         <path d="m60 97-9 16m21-17 11 16" stroke="#26352E" strokeWidth="4" strokeLinecap="round" />
@@ -100,12 +93,12 @@ function StageIllustration({ kind }: { kind: (typeof storyStages)[number]["kind"
     return (
       <svg viewBox="0 0 220 160" aria-hidden="true" className="stage-illustration">
         <path d="M31 70 78 43v20l45-24v31h66v76H31z" fill="#E9B8A7" />
-        <path d="M31 70 78 43v20l45-24v31" fill="none" stroke="#B85F45" strokeWidth="4" strokeLinejoin="round" />
-        <path d="M54 142V98h29v44m15 0V98h29v44m15 0v-31h34v31" fill="#FFFCF5" stroke="#B85F45" strokeWidth="3" />
-        <path d="M151 69V30h20v39" fill="#D88970" stroke="#B85F45" strokeWidth="3" />
+        <path d="M31 70 78 43v20l45-24v31" fill="none" stroke="#BF3D52" strokeWidth="4" strokeLinejoin="round" />
+        <path d="M54 142V98h29v44m15 0V98h29v44m15 0v-31h34v31" fill="#FFFFFF" stroke="#BF3D52" strokeWidth="3" />
+        <path d="M151 69V30h20v39" fill="#F28C7C" stroke="#BF3D52" strokeWidth="3" />
         <path d="M158 23c-7-10 8-11 2-20m9 17c-4-7 7-10 3-15" fill="none" stroke="#8F8C7F" strokeWidth="3" strokeLinecap="round" />
-        <rect x="138" y="95" width="31" height="28" rx="4" fill="#F4E2AC" stroke="#B85F45" strokeWidth="2" />
-        <path d="M144 108h19m-14-7 5-4 5 4" fill="none" stroke="#B85F45" strokeWidth="2" strokeLinecap="round" />
+        <rect x="138" y="95" width="31" height="28" rx="4" fill="#FFE19A" stroke="#BF3D52" strokeWidth="2" />
+        <path d="M144 108h19m-14-7 5-4 5 4" fill="none" stroke="#BF3D52" strokeWidth="2" strokeLinecap="round" />
         <path d="M22 146h180" stroke="#26352E" strokeWidth="3" strokeLinecap="round" />
       </svg>
     );
@@ -114,10 +107,10 @@ function StageIllustration({ kind }: { kind: (typeof storyStages)[number]["kind"
   if (kind === "shop") {
     return (
       <svg viewBox="0 0 220 160" aria-hidden="true" className="stage-illustration">
-        <path d="M37 67h148v78H37z" fill="#E8E1D2" stroke="#456E8A" strokeWidth="3" />
-        <path d="M28 66 44 31h134l16 35H28Z" fill="#F6F1E5" stroke="#456E8A" strokeWidth="3" />
-        <path d="M31 62h162c0 15-12 23-25 15-10 11-23 11-34 0-12 11-25 11-36 0-12 11-24 11-35 0-13 8-27 0-32-15Z" fill="#B5CBD1" stroke="#456E8A" strokeWidth="3" />
-        <path d="M56 92h53v53H56zm69 2h41v25h-41z" fill="#FFFCF5" stroke="#456E8A" strokeWidth="3" />
+        <path d="M37 67h148v78H37z" fill="#D7EEF8" stroke="#246B98" strokeWidth="3" />
+        <path d="M28 66 44 31h134l16 35H28Z" fill="#FFFFFF" stroke="#246B98" strokeWidth="3" />
+        <path d="M31 62h162c0 15-12 23-25 15-10 11-23 11-34 0-12 11-25 11-36 0-12 11-24 11-35 0-13 8-27 0-32-15Z" fill="#8ED3EC" stroke="#246B98" strokeWidth="3" />
+        <path d="M56 92h53v53H56zm69 2h41v25h-41z" fill="#FFFFFF" stroke="#246B98" strokeWidth="3" />
         <rect x="128" y="103" width="22" height="15" rx="3" fill="#D6A450" />
         <path d="M137 102v17" stroke="#A97124" strokeWidth="2" />
         <path d="M23 146h174" stroke="#26352E" strokeWidth="3" strokeLinecap="round" />
@@ -129,9 +122,9 @@ function StageIllustration({ kind }: { kind: (typeof storyStages)[number]["kind"
     <svg viewBox="0 0 220 160" aria-hidden="true" className="stage-illustration">
       <path d="m42 78 68-53 68 53v69H42z" fill="#E5D8BC" stroke="#8C7047" strokeWidth="3" strokeLinejoin="round" />
       <path d="m31 81 79-62 79 62" fill="none" stroke="#8C7047" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M88 147V99a22 22 0 0 1 44 0v48" fill="#B7C7B0" stroke="#47734F" strokeWidth="3" />
+      <path d="M88 147V99a22 22 0 0 1 44 0v48" fill="#A4DF9B" stroke="#287A4E" strokeWidth="3" />
       <circle cx="110" cy="95" r="7" fill="#9A6240" />
-      <path d="m99 118 11-12 12 12" fill="none" stroke="#47734F" strokeWidth="3" />
+      <path d="m99 118 11-12 12 12" fill="none" stroke="#287A4E" strokeWidth="3" />
       <path d="M74 87h18v20H74zm55-3h19v23h-19z" fill="#FFFCF5" stroke="#8C7047" strokeWidth="2" />
       <path d="M73 147h75" stroke="#8C7047" strokeWidth="3" strokeLinecap="round" />
     </svg>
@@ -263,6 +256,17 @@ export default function LessonExperience() {
     return () => window.clearTimeout(timer);
   }, [storyPlaying, storyStep]);
 
+  useEffect(() => {
+    if (!projectionMode) return;
+
+    function exitProjection(event: KeyboardEvent) {
+      if (event.key === "Escape") setProjectionMode(false);
+    }
+
+    window.addEventListener("keydown", exitProjection);
+    return () => window.removeEventListener("keydown", exitProjection);
+  }, [projectionMode]);
+
   function playStory() {
     if (storyPlaying) {
       setStoryPlaying(false);
@@ -274,13 +278,22 @@ export default function LessonExperience() {
 
   return (
     <div className={`lesson-shell${projectionMode ? " is-projecting" : ""}`}>
+      {projectionMode && (
+        <button
+          className="projection-exit"
+          type="button"
+          onClick={() => setProjectionMode(false)}
+        >
+          <span aria-hidden="true">×</span> Exit projection
+        </button>
+      )}
       <header className="topbar">
-        <a className="brand" href="#overview" aria-label="Laxmi Katoch Portfolio home">
+        <Link className="brand" href="/" aria-label="Laxmi Katoch Workshop home">
           <BrandMark />
-          <span className="brand-name">Laxmi Katoch Portfolio</span>
+          <span className="brand-name">Laxmi Katoch Workshop</span>
           <span className="brand-divider" />
           <span className="brand-description">Learning studio</span>
-        </a>
+        </Link>
         <div className="topbar-actions">
           <span className="edition-tag">CLASSROOM EDITION <span>01</span></span>
           <button
@@ -298,15 +311,15 @@ export default function LessonExperience() {
         </div>
       </header>
 
-      <div className="breadcrumb" aria-label="Course path">
-        <span>Class 10</span>
+      <nav className="breadcrumb" aria-label="Course path">
+        <Link href="/class-10/">Class 10</Link>
         <span aria-hidden="true">/</span>
-        <span>Social Science</span>
+        <Link href="/class-10/social-science/">Social Science</Link>
         <span aria-hidden="true">/</span>
-        <span>Economics</span>
+        <Link href="/class-10/social-science/economics/">Economics</Link>
         <span aria-hidden="true">/</span>
         <strong>Chapter 2</strong>
-      </div>
+      </nav>
 
       <main className="page-grid">
         <aside className="chapter-rail" aria-label="Chapter navigation">
@@ -655,7 +668,7 @@ export default function LessonExperience() {
           <footer className="chapter-footer">
             <div>
               <BrandMark />
-              <span>LAXMI KATOCH PORTFOLIO / CLASS 10 ECONOMICS</span>
+              <span>LAXMI KATOCH WORKSHOP / CLASS 10 ECONOMICS</span>
             </div>
             <a href="#overview">Back to the beginning ↑</a>
             <p>Based on NCERT · Understanding Economic Development · Chapter 2</p>

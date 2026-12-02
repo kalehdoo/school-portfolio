@@ -1,15 +1,13 @@
 import type { Metadata } from "next";
-import "@fontsource-variable/literata";
-import "@fontsource/atkinson-hyperlegible/400.css";
-import "@fontsource/atkinson-hyperlegible/700.css";
+import "@fontsource-variable/nunito";
 import "@fontsource/ibm-plex-mono/400.css";
 import "@fontsource/ibm-plex-mono/500.css";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Laxmi Katoch Portfolio | Sectors of the Indian Economy",
+  title: "Laxmi Katoch Workshop | Class 10 Learning",
   description:
-    "A classroom field guide to the Class 10 Economics chapter on sectors, GDP, GVA and employment.",
+    "Explore colorful, classroom-ready lessons from Laxmi Katoch Workshop.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
