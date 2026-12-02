@@ -1,0 +1,336 @@
+<template>
+  <style>
+    @font-face {
+      font-family: Literata;
+      src: url("assets/fonts/literata-latin-wght-normal.woff2") format("woff2");
+      font-style: normal;
+      font-weight: 200 900;
+    }
+
+    @font-face {
+      font-family: "Atkinson Hyperlegible";
+      src: url("assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2") format("woff2");
+      font-style: normal;
+      font-weight: 400;
+    }
+
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      color: #26352E;
+      font-family: "Atkinson Hyperlegible", Arial, sans-serif;
+    }
+
+    .clip {
+      position: absolute;
+    }
+
+    #kicker {
+      position: absolute;
+      top: 92px;
+      left: 171px;
+      right: 171px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: #5D665C;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 30px;
+      letter-spacing: .13em;
+    }
+
+    #kicker .chapter {
+      color: #47734F;
+    }
+
+    #title {
+      position: absolute;
+      top: 142px;
+      left: 165px;
+      right: 165px;
+      margin: 0;
+      font-family: Literata, Georgia, serif;
+      font-size: 88px;
+      font-weight: 500;
+      letter-spacing: -.045em;
+      line-height: 1;
+    }
+
+    #title em {
+      color: #47734F;
+      font-weight: 400;
+    }
+
+    #subtitle {
+      position: absolute;
+      top: 244px;
+      left: 170px;
+      color: #5D665C;
+      font-size: 32px;
+      letter-spacing: .01em;
+    }
+
+    .stage {
+      position: absolute;
+      top: 320px;
+      left: 180px;
+      width: 1560px;
+      height: 500px;
+    }
+
+    .stage-shell {
+      width: 100%;
+      height: 100%;
+      display: grid;
+      grid-template-columns: 600px minmax(0, 1fr);
+      grid-template-rows: auto auto auto;
+      align-content: center;
+      align-items: center;
+      column-gap: 76px;
+      padding: 48px 66px;
+      border: 1px solid #D9D0C0;
+      background: #FFFCF5;
+      box-shadow: 0 10px 28px rgba(38, 53, 46, .045);
+    }
+
+    .stage-header {
+      grid-column: 2;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: #777366;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 42px;
+      letter-spacing: .08em;
+    }
+
+    .stage-header b {
+      font-size: 42px;
+      font-weight: 400;
+    }
+
+    .field-stage .stage-header b {
+      color: #47734F;
+    }
+
+    .factory-stage .stage-header b {
+      color: #B35C43;
+    }
+
+    .shop-stage .stage-header b {
+      color: #456E8A;
+    }
+
+    .home-stage .stage-header b {
+      color: #8C7047;
+    }
+
+    .stage-art {
+      grid-column: 1;
+      grid-row: 1 / 4;
+      height: 380px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0;
+      background: #F3EDDF;
+    }
+
+    .stage-art svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    .stage-title {
+      grid-column: 2;
+      margin: 20px 0 10px;
+      font-family: Literata, Georgia, serif;
+      font-size: 82px;
+      font-weight: 500;
+      line-height: 1.02;
+    }
+
+    .stage-copy {
+      grid-column: 2;
+      margin: 0;
+      color: #5D665C;
+      font-size: 48px;
+      line-height: 1.25;
+    }
+
+    #stages,
+    #teaching-note {
+      inset: 0;
+    }
+
+    #closing {
+      position: absolute;
+      top: 850px;
+      left: 180px;
+      right: 180px;
+      display: flex;
+      align-items: center;
+      min-height: 96px;
+      padding: 18px 28px;
+      border-left: 4px solid #C68A2E;
+      background: #EEE7D7;
+    }
+
+    #closing p {
+      margin: 0;
+      font-family: Literata, Georgia, serif;
+      font-size: 60px;
+      letter-spacing: -.015em;
+    }
+
+    #source {
+      position: absolute;
+      top: 1000px;
+      left: 171px;
+      right: 171px;
+      display: flex;
+      justify-content: space-between;
+      color: #726E62;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 28px;
+      letter-spacing: .06em;
+    }
+  </style>
+
+  <div id="root" data-composition-id="journey" data-width="1920" data-height="1080">
+    <div id="kicker">
+      <span class="chapter">CLASS 10 · ECONOMICS · CHAPTER 2</span>
+      <span>LAXMI KATOCH PORTFOLIO / INDIA AT WORK</span>
+    </div>
+    <h1 id="title">
+      <span id="title-line"><span data-var-text="title">From field to shop</span></span>
+    </h1>
+    <p id="subtitle">
+      <span id="subtitle-line">One crop moves through three kinds of work</span>
+    </p>
+
+    <div id="stages" class="clip" data-start="0" data-duration="12">
+    <div id="stage-field" class="stage">
+      <div id="field-shell" class="stage-shell field-stage">
+        <div class="stage-header"><b>PRIMARY SECTOR</b></div>
+        <div class="stage-art">
+          <svg viewBox="0 0 310 179" aria-hidden="true">
+            <circle cx="251" cy="33" r="13" fill="#D9A94F" />
+            <path d="M0 117c51-24 100-23 150-3s107 13 160-9v74H0z" fill="#E5D9B4" />
+            <path d="M0 141c51-19 100-17 150 1s107 11 160-9v46H0z" fill="#AFC398" />
+            <path d="M37 169h239m-224-13h210m-194-13h178" fill="none" stroke="#47734F" stroke-width="2" opacity=".7" />
+            <g id="wheat-sway">
+              <path d="M121 135V74m0 23-15-16m15 34 17-17M166 135V61m0 27-14-14m14 33 16-18" fill="none" stroke="#47734F" stroke-width="4" stroke-linecap="round" />
+              <path d="M121 76c-10-6-12-14-9-21 8 3 12 9 9 21Zm0 10c10-7 14-14 11-21-9 3-13 9-11 21Zm45-27c-11-6-13-14-10-21 8 3 12 9 10 21Zm0 11c10-7 13-14 10-21-9 3-12 9-10 21Z" fill="#D8B85A" />
+            </g>
+            <path d="M63 127c-2-15 7-25 21-28l8 13-4 18" fill="#C68A2E" />
+            <circle cx="83" cy="94" r="9" fill="#9A6240" />
+            <path d="M73 93c2-9 15-12 21-5l-2 4H73Z" fill="#E3C47B" />
+            <path d="m73 112-9 16m21-17 11 16" stroke="#26352E" stroke-width="4" stroke-linecap="round" />
+          </svg>
+        </div>
+        <h2 class="stage-title">Farmer grows wheat</h2>
+        <p class="stage-copy">A crop from the field</p>
+      </div>
+    </div>
+
+    <div id="stage-factory" class="stage">
+      <div id="factory-shell" class="stage-shell factory-stage">
+        <div class="stage-header"><b>SECONDARY SECTOR</b></div>
+        <div class="stage-art">
+          <svg viewBox="0 0 310 179" aria-hidden="true">
+            <path d="m35 77 48-30v21l43-26v30h151v77H35z" fill="#E9B8A7" />
+            <path d="m35 77 48-30v21l43-26v30" fill="none" stroke="#B85F45" stroke-width="4" stroke-linejoin="round" />
+            <path d="M58 149v-46h30v46m18 0v-46h30v46m19 0v-30h42v30" fill="#FFFCF5" stroke="#B85F45" stroke-width="3" />
+            <path d="M227 78V31h21v47" fill="#D88970" stroke="#B85F45" stroke-width="3" />
+            <g id="factory-smoke">
+              <path d="M231 22c-7-10 8-11 2-20m14 16c-4-7 7-10 3-15" fill="none" stroke="#8F8C7F" stroke-width="3" stroke-linecap="round" />
+            </g>
+            <g id="factory-pack">
+              <rect x="205" y="103" width="31" height="28" rx="4" fill="#F4E2AC" stroke="#B85F45" stroke-width="2" />
+              <path d="M211 116h19m-14-7 5-4 5 4" fill="none" stroke="#B85F45" stroke-width="2" stroke-linecap="round" />
+            </g>
+            <path d="M24 153h265" stroke="#26352E" stroke-width="3" stroke-linecap="round" />
+          </svg>
+        </div>
+        <h2 class="stage-title">Factory makes biscuits</h2>
+        <p class="stage-copy">Wheat becomes a finished good</p>
+      </div>
+    </div>
+
+    <div id="stage-shop" class="stage">
+      <div id="shop-shell" class="stage-shell shop-stage">
+        <div class="stage-header"><b>TERTIARY SECTOR</b></div>
+        <div class="stage-art">
+          <svg viewBox="0 0 310 179" aria-hidden="true">
+            <path d="M56 77h198v78H56z" fill="#E8E1D2" stroke="#456E8A" stroke-width="3" />
+            <path d="m45 77 16-40h188l16 40H45Z" fill="#F6F1E5" stroke="#456E8A" stroke-width="3" />
+            <path d="M47 73h216c0 15-13 23-26 15-11 11-25 11-37 0-13 11-27 11-39 0-13 11-27 11-39 0-14 8-29 0-35-15Z" fill="#B5CBD1" stroke="#456E8A" stroke-width="3" />
+            <path d="M83 101h67v54H83zm87 4h51v29h-51z" fill="#FFFCF5" stroke="#456E8A" stroke-width="3" />
+            <g id="shop-biscuit">
+              <rect x="179" y="110" width="28" height="17" rx="3" fill="#D6A450" />
+              <path d="M191 109v19" stroke="#A97124" stroke-width="2" />
+            </g>
+            <path d="M38 156h235" stroke="#26352E" stroke-width="3" stroke-linecap="round" />
+          </svg>
+        </div>
+        <h2 class="stage-title">Shopkeeper sells biscuits</h2>
+        <p class="stage-copy">Trade brings goods to buyers</p>
+      </div>
+    </div>
+
+    <div id="stage-home" class="stage">
+      <div id="home-shell" class="stage-shell home-stage">
+        <div class="stage-header"><b>FINAL GOOD</b></div>
+        <div class="stage-art">
+          <svg viewBox="0 0 310 179" aria-hidden="true">
+            <path d="m63 89 92-69 92 69v69H63z" fill="#E5D8BC" stroke="#8C7047" stroke-width="3" stroke-linejoin="round" />
+            <path d="m49 91 106-79 106 79" fill="none" stroke="#8C7047" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M126 157v-57a29 29 0 0 1 58 0v57" fill="#B7C7B0" stroke="#47734F" stroke-width="3" />
+            <circle cx="155" cy="96" r="8" fill="#9A6240" />
+            <path d="m139 125 16-17 17 17" fill="none" stroke="#47734F" stroke-width="3" />
+            <rect x="86" y="94" width="24" height="25" fill="#FFFCF5" stroke="#8C7047" stroke-width="2" />
+            <rect x="201" y="90" width="27" height="28" fill="#FFFCF5" stroke="#8C7047" stroke-width="2" />
+            <path d="M80 159h151" stroke="#8C7047" stroke-width="3" stroke-linecap="round" />
+          </svg>
+        </div>
+        <h2 class="stage-title">Family takes biscuits home</h2>
+        <p class="stage-copy">The final good reaches a customer</p>
+      </div>
+    </div>
+
+    </div>
+
+    <div id="teaching-note" class="clip" data-start="0" data-duration="12">
+      <div id="closing">
+        <p id="closing-line"><span data-var-text="closing">Three sectors. One connected economy.</span></p>
+      </div>
+    </div>
+    <div id="source">
+      <span>ILLUSTRATED TEACHING STORY</span>
+      <span>NCERT · UNDERSTANDING ECONOMIC DEVELOPMENT · CLASS X</span>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#field-shell", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.42, ease: "expo.out" }, 0.28);
+    tl.to("#field-shell", { opacity: 0, y: -12, duration: 0.24, ease: "power2.in" }, 2.28);
+    tl.fromTo("#factory-shell", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.42, ease: "expo.out" }, 2.54);
+    tl.to("#factory-shell", { opacity: 0, y: -12, duration: 0.24, ease: "power2.in" }, 4.54);
+    tl.fromTo("#shop-shell", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.42, ease: "expo.out" }, 4.8);
+    tl.to("#shop-shell", { opacity: 0, y: -12, duration: 0.24, ease: "power2.in" }, 6.8);
+    tl.fromTo("#home-shell", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.42, ease: "expo.out" }, 7.06);
+    tl.fromTo("#closing", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.42, ease: "expo.out" }, 9.32);
+    tl.to("#wheat-sway", { rotation: -3, transformOrigin: "bottom center", duration: 0.42, ease: "power1.inOut" }, 0.92);
+    tl.to("#wheat-sway", { rotation: 2.5, duration: 0.52, ease: "power1.inOut" }, 1.34);
+    tl.to("#wheat-sway", { rotation: 0, duration: 0.36, ease: "power1.out" }, 1.86);
+    tl.fromTo("#factory-smoke", { opacity: 0.5, y: 6 }, { opacity: 1, y: -3, duration: 0.72, repeat: 1, yoyo: true, ease: "sine.inOut" }, 3.02);
+    tl.fromTo("#factory-pack", { opacity: 0, y: 8, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.42, ease: "back.out(1.6)" }, 3.36);
+    tl.fromTo("#shop-biscuit", { x: -12, opacity: 0.55 }, { x: 0, opacity: 1, duration: 0.45, ease: "power2.out" }, 5.12);
+
+    window.__timelines["journey"] = tl;
+  </script>
+</template>
