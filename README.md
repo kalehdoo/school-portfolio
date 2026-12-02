@@ -1,6 +1,6 @@
-# Laxmi Katoch Portfolio — classroom learning studio
+# Laxmi Katoch Workshop — classroom learning studio
 
-A responsive, teacher-facing lesson for Class 10 Social Science → Economics → Chapter 2, “Sectors of the Indian Economy.” The visual system uses warm paper surfaces, readable type, clear sector colors and illustrated classroom materials.
+A responsive classroom learning site organized by class, subject and chapter. Start at the colorful class-tile home page and navigate to Class 10 → Social Science → Economics → Chapter 2, “Sectors of the Indian Economy.” The interface uses locally bundled Nunito typography, vivid sector colors and projector-friendly lesson materials.
 
 ## Run locally
 

@@ -1,15 +1,15 @@
 :root {
-  --paper: #f6f1e5;
-  --surface: #fffcf5;
-  --ink: #26352e;
-  --muted: #5d665c;
-  --border: #d9d0c0;
-  --wheat: #c68a2e;
-  --agriculture: #47734f;
-  --manufacturing: #b85f45;
-  --services: #456e8a;
-  --font-display: "Literata Variable", Georgia, serif;
-  --font-body: "Atkinson Hyperlegible", Arial, sans-serif;
+  --paper: #fff7e6;
+  --surface: #ffffff;
+  --ink: #1f3045;
+  --muted: #4e6174;
+  --border: #d7e1e9;
+  --wheat: #c87016;
+  --agriculture: #287a4e;
+  --manufacturing: #bf3d52;
+  --services: #246b98;
+  --font-display: "Nunito Variable", Arial, sans-serif;
+  --font-body: "Nunito Variable", Arial, sans-serif;
   --font-data: "IBM Plex Mono", monospace;
 }
 
@@ -781,7 +781,7 @@ summary:focus-visible {
 
 .definition-text strong {
   text-decoration: underline;
-  text-decoration-color: #c68a2e;
+  text-decoration-color: var(--wheat);
   text-decoration-thickness: 1px;
   text-underline-offset: 4px;
 }
@@ -1414,11 +1414,11 @@ summary:focus-visible {
 
 .person:nth-child(2) b,
 .person:nth-child(4) b {
-  background: #c68a2e;
+  background: var(--wheat);
 }
 
 .person:nth-child(3) b {
-  background: #b85f45;
+  background: var(--manufacturing);
 }
 
 .person small {
@@ -1706,6 +1706,34 @@ summary:focus-visible {
   font-size: 18px;
 }
 
+.projection-exit {
+  position: fixed;
+  z-index: 20;
+  top: 16px;
+  right: 16px;
+  min-height: 44px;
+  padding: 8px 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border: 2px solid var(--surface);
+  border-radius: 999px;
+  background: var(--ink);
+  box-shadow: 0 3px 12px rgba(31, 48, 69, 0.24);
+  color: var(--surface);
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.projection-exit:hover {
+  background: var(--services);
+}
+
+.projection-exit span {
+  font-size: 22px;
+  line-height: 1;
+}
+
 @media (max-width: 980px) {
   .brand-description,
   .edition-tag {
@@ -1783,6 +1811,14 @@ summary:focus-visible {
     min-height: 40px;
     padding: 0 9px;
     font-size: 12px;
+  }
+
+  .projection-exit {
+    top: 8px;
+    right: 8px;
+    min-height: 40px;
+    padding: 6px 12px;
+    font-size: 14px;
   }
 
   .breadcrumb {

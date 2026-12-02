@@ -14,19 +14,19 @@ export const sectors: {
   {
     name: "Primary",
     shortName: "Primary",
-    color: "#47734F",
+    color: "#287A4E",
     description: "Uses natural resources: farming, fishing, forestry",
   },
   {
     name: "Secondary",
     shortName: "Secondary",
-    color: "#B85F45",
+    color: "#BF3D52",
     description: "Makes goods from raw materials: factories, construction",
   },
   {
     name: "Tertiary",
     shortName: "Services",
-    color: "#456E8A",
+    color: "#246B98",
     description: "Provides services: transport, shops, banking, education",
   },
 ];

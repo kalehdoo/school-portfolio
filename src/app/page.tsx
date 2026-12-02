@@ -1,5 +1,5 @@
-import LessonExperience from "./lesson-experience";
+import { HomeCatalog } from "./catalog";
 
 export default function Home() {
-  return <LessonExperience />;
+  return <HomeCatalog />;
 }
