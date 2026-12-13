@@ -1,0 +1,1568 @@
+.lessonShell {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 90% 4%, rgba(142, 211, 236, 0.18), transparent 25rem),
+    var(--paper);
+}
+
+.topbar {
+  min-height: 72px;
+  padding: 12px clamp(20px, 5vw, 76px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-bottom: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.brand,
+.headerActions {
+  display: flex;
+  align-items: center;
+}
+
+.brand {
+  gap: 11px;
+  font-size: 15px;
+  font-weight: 900;
+}
+
+.brandMark {
+  width: 32px;
+  height: 32px;
+  color: var(--agriculture);
+}
+
+.brandMark svg,
+.footer svg {
+  width: 100%;
+  height: 100%;
+}
+
+.headerActions {
+  gap: 20px;
+}
+
+.edition,
+.eyebrow,
+.railLabel,
+.cardEyebrow,
+.choiceLabel,
+.heroCaption,
+.heroTags,
+.mathStrip > span,
+.gameIntro > span,
+.activityFooter > span,
+.reflection > span,
+.footer > span {
+  color: var(--muted);
+  font-family: var(--font-data);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  line-height: 1.5;
+}
+
+.edition b {
+  margin-left: 6px;
+  color: var(--wheat);
+}
+
+.breadcrumb {
+  min-height: 44px;
+  padding: 0 clamp(20px, 5vw, 76px);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.breadcrumb a {
+  color: var(--services);
+}
+
+.breadcrumb strong {
+  color: var(--ink);
+}
+
+.pageGrid {
+  width: min(1440px, calc(100% - 64px));
+  margin: 30px auto 0;
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: clamp(36px, 6vw, 88px);
+  align-items: start;
+}
+
+.rail {
+  position: sticky;
+  top: 24px;
+  padding: 17px 0 20px;
+}
+
+.railHeading {
+  padding-bottom: 22px;
+  border-bottom: 1px solid var(--border);
+}
+
+.railHeading p {
+  margin: 10px 0 0;
+  font-size: 22px;
+  font-weight: 900;
+  line-height: 1.2;
+}
+
+.railLabel {
+  display: block;
+  margin: 21px 0 8px;
+}
+
+.railLink {
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+  padding: 7px 5px;
+  border-bottom: 1px solid rgba(31, 48, 69, 0.07);
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.railLink:hover {
+  color: var(--services);
+}
+
+.railLink > span {
+  flex: 0 0 19px;
+  color: var(--wheat);
+  font-family: var(--font-data);
+  font-size: 10px;
+}
+
+.teacherNote {
+  margin-top: 25px;
+  padding: 15px;
+  border: 1px solid #cfe0e5;
+  background: #eaf7fb;
+}
+
+.teacherNote > span {
+  color: var(--services);
+}
+
+.teacherNote .eyebrow {
+  margin: 4px 0;
+}
+
+.teacherNote > p:not(.eyebrow) {
+  margin: 7px 0 10px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.teacherNote small {
+  color: var(--services);
+  font-family: var(--font-data);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.lessonContent {
+  min-width: 0;
+  background: var(--surface);
+  box-shadow: 0 16px 48px rgba(31, 48, 69, 0.07);
+}
+
+.hero {
+  min-height: 415px;
+  position: relative;
+  padding: clamp(34px, 6vw, 72px) clamp(28px, 6vw, 76px) 57px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(190px, 0.75fr);
+  align-items: center;
+  gap: 10px;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 80% 47%, rgba(255, 207, 101, 0.25), transparent 35%),
+    #fffaf0;
+}
+
+.heroCopy {
+  position: relative;
+  z-index: 1;
+}
+
+.hero .eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.hero .eyebrow > span {
+  width: 25px;
+  height: 2px;
+  background: var(--wheat);
+}
+
+.hero h1 {
+  margin: 18px 0 15px;
+  font-size: clamp(43px, 6vw, 70px);
+  font-weight: 900;
+  letter-spacing: -0.06em;
+  line-height: 0.98;
+}
+
+.hero h1 em {
+  color: var(--agriculture);
+  font-family: var(--font-display);
+  font-style: normal;
+}
+
+.heroLede {
+  max-width: 530px;
+  margin: 0;
+  color: var(--muted);
+  font-size: clamp(17px, 2vw, 21px);
+  line-height: 1.5;
+}
+
+.heroTags {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 23px;
+  color: var(--ink);
+}
+
+.heroTags i {
+  color: var(--wheat);
+  font-style: normal;
+}
+
+.heroArt {
+  width: min(100%, 300px);
+  justify-self: center;
+}
+
+.heroArt svg {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.heroCaption {
+  position: absolute;
+  right: 28px;
+  bottom: 17px;
+  left: 28px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+}
+
+.heroCaption span {
+  color: var(--wheat);
+}
+
+.welcomeNote {
+  min-height: 115px;
+  padding: 24px clamp(28px, 6vw, 76px);
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.dropCap {
+  align-self: start;
+  color: var(--wheat);
+  font-family: var(--font-display);
+  font-size: 60px;
+  font-weight: 900;
+  line-height: 0.95;
+}
+
+.welcomeNote > p {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.65;
+}
+
+.sideNote {
+  color: var(--muted);
+  font-family: var(--font-data);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  line-height: 1.6;
+  text-align: right;
+}
+
+.lessonSection {
+  padding: clamp(37px, 6vw, 70px) clamp(28px, 6vw, 76px);
+  border-bottom: 1px solid var(--border);
+  scroll-margin-top: 20px;
+}
+
+.tintedSection {
+  background: #f3f9f8;
+}
+
+.sectionHeading {
+  margin-bottom: 27px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 0.75fr);
+  align-items: end;
+  gap: 28px;
+}
+
+.sectionHeading .eyebrow {
+  margin: 0 0 10px;
+  color: var(--services);
+}
+
+.sectionHeading h2 {
+  margin: 0;
+  font-size: clamp(30px, 4vw, 43px);
+  font-weight: 900;
+  letter-spacing: -0.045em;
+  line-height: 1.12;
+}
+
+.sectionIntro {
+  margin: 0;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+.storyCard {
+  padding: 22px;
+  display: grid;
+  grid-template-columns: 64px 1fr;
+  gap: 18px;
+  border: 1px solid #f0d7aa;
+  background: #fffaf0;
+}
+
+.storyAvatar {
+  width: 60px;
+  height: 60px;
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+  background: #ffcf65;
+  font-size: 28px;
+  font-weight: 900;
+}
+
+.cardEyebrow {
+  margin: 0 0 8px;
+  font-size: 10px;
+}
+
+.storyQuote {
+  margin: 0 0 8px;
+  font-size: clamp(17px, 2vw, 21px);
+  font-weight: 800;
+  line-height: 1.5;
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.muted:last-child {
+  margin-bottom: 0;
+}
+
+.cardGrid,
+.threeCards,
+.bankGrid,
+.threeChoices {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.cardGrid {
+  margin-top: 15px;
+}
+
+.miniCard,
+.conceptCard,
+.bankGrid article {
+  min-height: 150px;
+  padding: 18px;
+  border: 1px solid var(--border);
+  background: #fff;
+}
+
+.miniCard > span {
+  color: var(--wheat);
+  font-family: var(--font-data);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.miniCard h3,
+.conceptCard h3,
+.bankGrid h3,
+.choiceCard h3,
+.shoppingStep h3 {
+  margin: 9px 0 6px;
+  font-size: 18px;
+  font-weight: 900;
+  line-height: 1.25;
+}
+
+.miniCard p,
+.conceptCard p,
+.bankGrid article p,
+.shoppingStep p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.takeaway {
+  margin-top: 17px;
+  padding: 13px 15px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  border-left: 3px solid var(--wheat);
+  background: #fff8e9;
+}
+
+.takeaway > span {
+  color: var(--wheat);
+}
+
+.takeaway p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.conceptCard {
+  min-height: 200px;
+  padding: 21px;
+}
+
+.conceptIcon {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: #eaf7fb;
+  color: var(--services);
+  font-size: 24px;
+  font-weight: 900;
+}
+
+.noteStrip,
+.adultNote {
+  margin-top: 15px;
+  padding: 15px 18px;
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  border: 1px solid #cfe0e5;
+  background: #eaf7fb;
+  font-size: 14px;
+}
+
+.noteStrip strong {
+  flex: 0 0 auto;
+}
+
+.noteStrip span,
+.adultNote {
+  color: var(--muted);
+  line-height: 1.55;
+}
+
+.needsGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 44px minmax(0, 1fr);
+  align-items: center;
+  gap: 11px;
+}
+
+.choiceCard {
+  min-height: 235px;
+  padding: 23px;
+  border: 2px solid;
+}
+
+.needCard {
+  border-color: #b7dcb0;
+  background: #f2faf0;
+}
+
+.wantCard {
+  border-color: #f2c0b5;
+  background: #fff5f2;
+}
+
+.choiceLabel {
+  font-size: 10px;
+}
+
+.needCard .choiceLabel {
+  color: var(--agriculture);
+}
+
+.wantCard .choiceLabel {
+  color: #a63e36;
+}
+
+.choiceCard ul,
+.safetyCard ul {
+  margin: 12px 0 0;
+  padding-left: 20px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.versus {
+  color: var(--muted);
+  font-family: var(--font-data);
+  font-size: 9px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.questionBox {
+  margin-top: 16px;
+  padding: 16px;
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  background: #fff8e9;
+}
+
+.questionBox > span {
+  color: var(--wheat);
+  font-size: 24px;
+  font-weight: 900;
+}
+
+.questionBox p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.savingPath {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  align-items: center;
+  gap: 35px;
+}
+
+.jar {
+  width: 130px;
+  height: 152px;
+  position: relative;
+  margin: 0 auto;
+  display: flex;
+  align-items: end;
+  justify-content: center;
+  gap: 5px;
+  padding-bottom: 22px;
+  border: 4px solid #246b98;
+  border-top: 0;
+  border-radius: 18px 18px 30px 30px;
+  background: rgba(255, 255, 255, 0.7);
+}
+
+.jar::before {
+  position: absolute;
+  top: -5px;
+  right: -8px;
+  left: -8px;
+  height: 12px;
+  border: 4px solid #246b98;
+  border-radius: 8px;
+  background: #8ed3ec;
+  content: "";
+}
+
+.jar span {
+  position: absolute;
+  top: 36px;
+  left: 50%;
+  color: #c87016;
+  font-size: 32px;
+  font-weight: 900;
+  transform: translateX(-50%);
+}
+
+.jar i {
+  width: 19px;
+  height: 19px;
+  border: 2px solid #8e6321;
+  border-radius: 50%;
+  background: #ffcf65;
+}
+
+.pathSteps {
+  display: grid;
+  gap: 10px;
+}
+
+.pathSteps > div {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.pathSteps b {
+  width: 26px;
+  height: 26px;
+  flex: 0 0 26px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #a4df9b;
+  font-size: 13px;
+}
+
+.pathSteps p {
+  margin: 2px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.pathSteps strong {
+  color: var(--ink);
+}
+
+.mathStrip {
+  margin-top: 25px;
+  padding: 17px 20px;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 16px;
+  background: #fff;
+  border: 1px solid var(--border);
+}
+
+.mathStrip > span {
+  color: var(--services);
+  font-size: 10px;
+}
+
+.mathStrip p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.mathStrip strong {
+  color: var(--agriculture);
+  font-size: 18px;
+}
+
+.shoppingList {
+  border-top: 1px solid var(--border);
+}
+
+.shoppingStep {
+  min-height: 76px;
+  padding: 13px 4px;
+  display: grid;
+  grid-template-columns: 54px 1fr;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+.shoppingStep > span {
+  color: var(--wheat);
+  font-family: var(--font-data);
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.shoppingStep h3 {
+  margin: 0 0 3px;
+}
+
+.pricePuzzle {
+  margin-top: 20px;
+  padding: 19px 21px;
+  border: 1px solid #f0d7aa;
+  background: #fffaf0;
+}
+
+.pricePuzzle > p:not(.cardEyebrow) {
+  margin: 0 0 12px;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.pricePuzzle details {
+  color: var(--services);
+  font-size: 14px;
+}
+
+.pricePuzzle summary {
+  width: fit-content;
+  cursor: pointer;
+  font-weight: 800;
+}
+
+.pricePuzzle details p {
+  margin: 9px 0 0;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.budgetCard {
+  max-width: 590px;
+  margin: 0 auto;
+  padding: 22px;
+  border: 1px solid var(--border);
+  background: #fff;
+}
+
+.budgetHeader {
+  margin-bottom: 11px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.budgetHeader h3 {
+  margin: 4px 0 0;
+  font-size: 24px;
+  font-weight: 900;
+}
+
+.budgetStamp {
+  width: 53px;
+  height: 53px;
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--agriculture);
+  border-radius: 50%;
+  color: var(--agriculture);
+  font-family: var(--font-data);
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  transform: rotate(9deg);
+}
+
+.budgetRow {
+  padding: 11px 1px;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border);
+  font-size: 14px;
+}
+
+.budgetRow b {
+  font-family: var(--font-data);
+}
+
+.budgetTotal {
+  border-bottom: 2px solid var(--ink);
+  font-weight: 900;
+}
+
+.budgetCard .muted {
+  margin-bottom: 0;
+}
+
+.formula {
+  margin: 18px auto 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.formula span {
+  padding: 9px 12px;
+  border: 1px solid var(--border);
+  background: #fff;
+  font-family: var(--font-data);
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.formula b {
+  color: var(--wheat);
+}
+
+.bankGrid article {
+  min-height: 178px;
+}
+
+.bankGrid article > span {
+  color: var(--services);
+  font-size: 23px;
+  font-weight: 900;
+}
+
+.bankGrid h3 {
+  margin-top: 7px;
+}
+
+.adultNote {
+  display: block;
+}
+
+.adultNote strong {
+  color: var(--ink);
+}
+
+.digitalFlow {
+  display: grid;
+  grid-template-columns: 1fr 30px 1fr 30px 1fr;
+  align-items: center;
+  gap: 9px;
+}
+
+.digitalFlow > div {
+  min-height: 134px;
+  padding: 15px 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  border: 1px solid #bddfe9;
+  background: #fff;
+  text-align: center;
+}
+
+.digitalFlow > div > span {
+  color: var(--services);
+  font-family: var(--font-data);
+  font-size: 10px;
+}
+
+.digitalFlow > div > b {
+  font-size: 17px;
+}
+
+.digitalFlow small {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.digitalFlow > i {
+  color: var(--wheat);
+  font-style: normal;
+  font-size: 19px;
+  text-align: center;
+}
+
+.safetyCard {
+  margin-top: 17px;
+  padding: 19px 21px;
+  border: 1px solid #f2c0b5;
+  background: #fff5f2;
+}
+
+.safetyCard .cardEyebrow {
+  color: #a63e36;
+}
+
+.safetyCard ul {
+  margin-top: 5px;
+}
+
+.threeChoices article {
+  min-height: 195px;
+  position: relative;
+  padding: 20px;
+  border: 1px solid var(--border);
+}
+
+.threeChoices article > span {
+  font-family: var(--font-data);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.spendChoice {
+  background: #fff8e9;
+}
+
+.saveChoice {
+  background: #f2faf0;
+}
+
+.shareChoice {
+  background: #f1f7fc;
+}
+
+.spendChoice > span,
+.spendChoice > i {
+  color: var(--wheat);
+}
+
+.saveChoice > span,
+.saveChoice > i {
+  color: var(--agriculture);
+}
+
+.shareChoice > span,
+.shareChoice > i {
+  color: var(--services);
+}
+
+.threeChoices h3 {
+  margin: 11px 0 6px;
+  font-size: 24px;
+  font-weight: 900;
+}
+
+.threeChoices p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.threeChoices article > i {
+  position: absolute;
+  right: 17px;
+  bottom: 10px;
+  font-size: 28px;
+  font-style: normal;
+}
+
+.balanceNote {
+  margin: 17px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+  text-align: center;
+}
+
+.activitySection {
+  background: #fff8e9;
+}
+
+.gameBoard {
+  padding: 21px;
+  border: 2px dashed #d9b866;
+  background: rgba(255, 255, 255, 0.78);
+}
+
+.gameIntro > span {
+  color: var(--wheat);
+  font-size: 11px;
+}
+
+.gameIntro > p {
+  margin: 5px 0 15px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.marketItems {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 9px;
+}
+
+.marketItem {
+  min-height: 108px;
+  padding: 11px 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 1px solid var(--border);
+  background: #fff;
+}
+
+.marketItem span {
+  color: var(--services);
+  font-family: var(--font-data);
+  font-size: 9px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.marketItem strong {
+  font-size: 14px;
+}
+
+.marketItem b {
+  color: var(--agriculture);
+  font-family: var(--font-data);
+  font-size: 15px;
+}
+
+.gameSteps {
+  margin: 16px 0;
+  padding-left: 23px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.gamePrompt {
+  margin: 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.activityFooter {
+  padding: 12px 4px 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.activityFooter p {
+  flex: 1;
+  margin: 0;
+  font-size: 14px;
+}
+
+.activityFooter > span {
+  font-size: 9px;
+}
+
+.checklist {
+  max-width: 670px;
+  margin: 0 auto;
+  padding: 21px 24px;
+  border: 1px solid #b7dcb0;
+  background: #f2faf0;
+}
+
+.checklist > p:not(.cardEyebrow) {
+  margin: 11px 0 0;
+  display: flex;
+  align-items: baseline;
+  gap: 11px;
+  font-size: 15px;
+}
+
+.checklist > p > span {
+  color: var(--agriculture);
+  font-size: 20px;
+}
+
+.reflection {
+  margin-top: 21px;
+  padding: 17px 20px 10px;
+  background: #fffaf0;
+}
+
+.reflection > span {
+  color: var(--wheat);
+  font-size: 10px;
+}
+
+.reflection p {
+  margin: 7px 0 8px;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.reflection div {
+  height: 29px;
+  border-bottom: 1px solid #9aabba;
+}
+
+.footer {
+  margin-top: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.footer > span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 9px;
+}
+
+.footer svg {
+  width: 24px;
+  height: 24px;
+  color: var(--agriculture);
+}
+
+.footer p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+@media (max-width: 1120px) {
+  .pageGrid {
+    width: calc(100% - 40px);
+    grid-template-columns: 190px minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .railLink {
+    font-size: 12px;
+  }
+
+  .hero {
+    padding-right: 35px;
+    padding-left: 35px;
+  }
+
+  .lessonSection {
+    padding-right: 35px;
+    padding-left: 35px;
+  }
+
+  .marketItems {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .topbar {
+    min-height: 64px;
+  }
+
+  .brand {
+    gap: 8px;
+    font-size: 13px;
+  }
+
+  .brandMark {
+    width: 27px;
+    height: 27px;
+  }
+
+  .edition {
+    display: none;
+  }
+
+  .pageGrid {
+    width: calc(100% - 24px);
+    margin-top: 12px;
+    display: block;
+  }
+
+  .rail {
+    position: static;
+    margin-bottom: 12px;
+    padding: 12px;
+    border: 1px solid var(--border);
+    background: #fff;
+  }
+
+  .railHeading,
+  .teacherNote,
+  .railLabel {
+    display: none;
+  }
+
+  .rail nav {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 3px 8px;
+  }
+
+  .railLink {
+    padding: 6px 4px;
+    font-size: 11px;
+  }
+
+  .hero {
+    min-height: 0;
+    grid-template-columns: minmax(0, 1fr) 145px;
+    padding: 34px 22px 48px;
+  }
+
+  .hero h1 {
+    font-size: clamp(39px, 9vw, 58px);
+  }
+
+  .heroArt {
+    width: 150px;
+  }
+
+  .heroCaption {
+    right: 18px;
+    left: 18px;
+  }
+
+  .welcomeNote {
+    grid-template-columns: 37px minmax(0, 1fr);
+    padding: 20px 22px;
+  }
+
+  .dropCap {
+    font-size: 49px;
+  }
+
+  .welcomeNote > p {
+    font-size: 15px;
+  }
+
+  .sideNote {
+    display: none;
+  }
+
+  .lessonSection {
+    padding: 36px 22px;
+  }
+
+  .sectionHeading {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .sectionIntro {
+    max-width: 540px;
+  }
+
+  .cardGrid,
+  .threeCards,
+  .bankGrid,
+  .threeChoices {
+    grid-template-columns: 1fr;
+  }
+
+  .miniCard,
+  .conceptCard,
+  .bankGrid article,
+  .threeChoices article {
+    min-height: 0;
+  }
+
+  .needsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .versus {
+    padding: 2px;
+  }
+
+  .choiceCard {
+    min-height: 0;
+  }
+
+  .savingPath {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .jar {
+    width: 105px;
+    height: 128px;
+  }
+
+  .mathStrip {
+    grid-template-columns: 1fr auto;
+    gap: 6px 12px;
+  }
+
+  .mathStrip > span {
+    grid-column: 1 / -1;
+  }
+
+  .mathStrip strong {
+    font-size: 15px;
+  }
+
+  .digitalFlow {
+    grid-template-columns: 1fr;
+    gap: 7px;
+  }
+
+  .digitalFlow > div {
+    min-height: 100px;
+  }
+
+  .digitalFlow > i {
+    transform: rotate(90deg);
+  }
+
+  .marketItems {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .activityFooter {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .activityFooter p {
+    min-width: 65%;
+  }
+}
+
+@media (max-width: 440px) {
+  .topbar {
+    padding-right: 12px;
+    padding-left: 12px;
+  }
+
+  .breadcrumb {
+    padding-right: 14px;
+    padding-left: 14px;
+    font-size: 12px;
+  }
+
+  .brand {
+    font-size: 11px;
+  }
+
+  :global(.download-button) {
+    min-height: 36px;
+    gap: 5px;
+    padding: 0 8px;
+    font-size: 12px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr 96px;
+    gap: 3px;
+    padding-right: 16px;
+    padding-left: 16px;
+  }
+
+  .hero h1 {
+    font-size: 39px;
+  }
+
+  .heroLede {
+    font-size: 15px;
+  }
+
+  .heroArt {
+    width: 110px;
+  }
+
+  .heroTags {
+    gap: 6px;
+    font-size: 9px;
+  }
+
+  .welcomeNote,
+  .lessonSection {
+    padding-right: 16px;
+    padding-left: 16px;
+  }
+
+  .storyCard {
+    grid-template-columns: 1fr;
+  }
+
+  .storyAvatar {
+    width: 46px;
+    height: 46px;
+    font-size: 22px;
+  }
+
+  .marketItems {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .gameBoard {
+    padding: 14px;
+  }
+}
+
+@media print {
+  .lessonShell {
+    background: #fff;
+  }
+
+  .topbar,
+  .breadcrumb,
+  .rail,
+  :global(.download-button) {
+    display: none !important;
+  }
+
+  .pageGrid {
+    width: 100%;
+    margin: 0;
+    display: block;
+  }
+
+  .lessonContent {
+    box-shadow: none;
+  }
+
+  .hero {
+    min-height: 0;
+    padding: 25pt 22pt 38pt;
+    break-inside: avoid;
+  }
+
+  .hero h1 {
+    font-size: 34pt;
+  }
+
+  .heroArt {
+    width: 190px;
+  }
+
+  .welcomeNote {
+    grid-template-columns: 37px 1fr;
+    padding: 14pt 0;
+  }
+
+  .welcomeNote > p {
+    font-size: 11pt;
+  }
+
+  .sideNote {
+    display: none;
+  }
+
+  .lessonSection {
+    padding: 20pt 0 22pt;
+    break-inside: auto;
+  }
+
+  .sectionHeading {
+    margin-bottom: 12pt;
+    gap: 12pt;
+  }
+
+  .sectionHeading h2 {
+    font-size: 23pt;
+  }
+
+  .sectionIntro {
+    font-size: 9pt;
+  }
+
+  .storyCard,
+  .miniCard,
+  .conceptCard,
+  .choiceCard,
+  .budgetCard,
+  .bankGrid article,
+  .threeChoices article,
+  .gameBoard,
+  .checklist,
+  .reflection,
+  .pricePuzzle,
+  .safetyCard,
+  .questionBox,
+  .mathStrip,
+  .noteStrip,
+  .adultNote {
+    break-inside: avoid;
+  }
+
+  .cardGrid,
+  .threeCards,
+  .bankGrid,
+  .threeChoices {
+    gap: 7pt;
+  }
+
+  .miniCard,
+  .conceptCard,
+  .bankGrid article,
+  .threeChoices article,
+  .choiceCard {
+    padding: 12pt;
+  }
+
+  .miniCard h3,
+  .conceptCard h3,
+  .bankGrid h3,
+  .choiceCard h3,
+  .shoppingStep h3 {
+    font-size: 12pt;
+  }
+
+  .miniCard p,
+  .conceptCard p,
+  .bankGrid article p,
+  .shoppingStep p,
+  .choiceCard ul,
+  .safetyCard ul {
+    font-size: 9pt;
+  }
+
+  .takeaway,
+  .questionBox,
+  .adultNote,
+  .noteStrip {
+    margin-top: 9pt;
+    padding: 9pt;
+  }
+
+  .teacherNote,
+  .pricePuzzle details summary {
+    display: none;
+  }
+
+  .pricePuzzle details > p {
+    display: block;
+  }
+
+  .digitalFlow {
+    gap: 6pt;
+  }
+
+  .digitalFlow > div {
+    min-height: 88pt;
+  }
+
+  .marketItems {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
+  .marketItem {
+    min-height: 60pt;
+    padding: 7pt;
+  }
+
+  .gameSteps {
+    line-height: 1.5;
+  }
+
+  .footer {
+    margin-top: 18pt;
+    break-inside: avoid;
+  }
+
+  .lessonContent h2,
+  .lessonContent h3 {
+    break-after: avoid;
+  }
+
+  a[href^="http"]::after {
+    content: "";
+  }
+}

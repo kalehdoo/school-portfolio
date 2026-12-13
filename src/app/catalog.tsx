@@ -138,7 +138,7 @@ export function HomeCatalog() {
         <section className={styles.tileGrid} aria-label="Choose a class">
           {Array.from({ length: 12 }, (_, index) => {
             const classNumber = index + 1;
-            const isAvailable = classNumber === 10;
+            const isAvailable = classNumber === 5 || classNumber === 10;
             return (
               <CatalogTile
                 key={classNumber}
@@ -147,15 +147,39 @@ export function HomeCatalog() {
                 badge={isAvailable ? "OPEN CLASS" : "COMING SOON"}
                 number={String(classNumber).padStart(2, "0")}
                 tone={classTones[index % classTones.length]}
-                href={isAvailable ? "/class-10/" : undefined}
+                href={isAvailable ? `/class-${classNumber}/` : undefined}
               />
             );
           })}
         </section>
         <p className={styles.catalogNote}>
           <span aria-hidden="true">✦</span>
-          Class 10 is ready to explore. More class spaces are on their way.
+          Classes 5 and 10 are ready to explore. More class spaces are on their way.
         </p>
+      </main>
+    </CatalogFrame>
+  );
+}
+
+export function ClassFiveCatalog() {
+  return (
+    <CatalogFrame breadcrumbs={[{ label: "Home", href: "/" }, { label: "Class 5" }]}>
+      <main className={styles.catalogMain}>
+        <PageIntro
+          eyebrow="YOUR CLASSROOM"
+          title="Welcome to Class 5"
+          description="Explore practical ideas and build skills for everyday life."
+        />
+        <section className={styles.tileGrid} aria-label="Class 5 subjects">
+          <CatalogTile
+            title="Financial Literacy"
+            description="Learn how to make thoughtful choices with money through stories, activities and everyday examples."
+            badge="CHAPTER 1 · OPEN LESSON"
+            tone="green"
+            number="01"
+            href="/class-5/financial-literacy/"
+          />
+        </section>
       </main>
     </CatalogFrame>
   );
