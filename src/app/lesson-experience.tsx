@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState, type CSSProperties, type RefObject } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { BrandMark } from "./brand-mark";
 import {
   chapterSections,
@@ -297,6 +298,18 @@ export default function LessonExperience() {
         <div className="topbar-actions">
           <span className="edition-tag">CLASSROOM EDITION <span>01</span></span>
           <button
+            className="download-button"
+            type="button"
+            aria-label="Download lesson as PDF (opens the print dialog)"
+            title="Choose Save as PDF in your browser's print dialog"
+            onClick={() => window.print()}
+          >
+            <svg viewBox="0 0 20 20" aria-hidden="true">
+              <path d="M10 2.5v9m0 0 3.5-3.5M10 11.5 6.5 8M3 13v3.5h14V13" />
+            </svg>
+            <span className="download-button-label">Download lesson</span>
+          </button>
+          <button
             className={`project-button${projectionMode ? " is-active" : ""}`}
             type="button"
             aria-pressed={projectionMode}
@@ -413,6 +426,14 @@ export default function LessonExperience() {
                   <source src={`${publicBasePath}/media/sector-story.mp4`} type="video/mp4" />
                   Your browser cannot play this video. Follow the illustrated journey below.
                 </video>
+                <Image
+                  className="print-story-poster"
+                  src={`${publicBasePath}/media/sector-story-poster.jpg`}
+                  alt="Illustration of the journey from wheat to biscuits"
+                  width={1200}
+                  height={675}
+                  loading="eager"
+                />
                 <figcaption id="story-film-caption">
                   A 12-second silent illustration. The four stops below also describe the journey.
                 </figcaption>
@@ -548,6 +569,37 @@ export default function LessonExperience() {
             </div>
 
             <SectorComparison />
+
+            <table className="print-sector-table">
+              <caption>Sector shares in India’s economy (percent)</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Measure</th>
+                  <th scope="col">Year</th>
+                  {sectors.map((sector) => (
+                    <th scope="col" key={sector.name}>{sector.name}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {(["gva", "employment"] as const).flatMap((metric) =>
+                  sectorData[metric].years.map((year) => (
+                    <tr key={`${metric}-${year.year}`}>
+                      <th scope="row">
+                        {metric === "gva" ? "GVA" : "Employment"}
+                      </th>
+                      <td>{year.year}</td>
+                      {sectors.map((sector) => (
+                        <td key={sector.name}>
+                          {sectorData[metric].approximate ? "≈" : ""}
+                          {year.values[sector.name]}%
+                        </td>
+                      ))}
+                    </tr>
+                  )),
+                )}
+              </tbody>
+            </table>
 
             <div className="chart-takeaway">
               <span className="takeaway-mark" aria-hidden="true">↗</span>
