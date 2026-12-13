@@ -238,6 +238,7 @@ export default function LessonExperience() {
   const [storyPlaying, setStoryPlaying] = useState(false);
   const [storyStep, setStoryStep] = useState(0);
   const [projectionMode, setProjectionMode] = useState(false);
+  const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
   const [answerOpen, setAnswerOpen] = useState(false);
   const valueChainRef = useRef<HTMLDivElement>(null);
   const employmentRef = useRef<HTMLDivElement>(null);
@@ -324,32 +325,49 @@ export default function LessonExperience() {
         <strong>Chapter 2</strong>
       </nav>
 
-      <main className="page-grid">
-        <aside className="chapter-rail" aria-label="Chapter navigation">
-          <div className="rail-heading">
-            <span className="eyebrow">ECONOMICS · CHAPTER 02</span>
-            <p>Sectors of the<br />Indian Economy</p>
-          </div>
-          <nav>
-            <span className="rail-label">IN THIS LESSON</span>
-            {chapterSections.map((section) => (
-              <a className="chapter-link" href={`#${section.id}`} key={section.id}>
-                <span>{section.number}</span>
-                {section.label}
-              </a>
-            ))}
-          </nav>
-          <div className="teacher-note">
-            <span className="teacher-note-icon" aria-hidden="true">✳</span>
-            <p className="eyebrow">TEACHER’S NOTE</p>
-            <p>Begin with a familiar object. Follow its journey before naming the sectors.</p>
-            <span className="note-time">20 MIN · DISCUSSION-READY</span>
-          </div>
-          <div className="rail-footer">
-            <span className="status-dot" />
-            Built for the classroom
-          </div>
-        </aside>
+      <main className={`page-grid${sidebarCollapsed ? " is-sidebar-collapsed" : ""}`}>
+        <div className="chapter-sidebar">
+          <button
+            className="chapter-sidebar-toggle"
+            type="button"
+            aria-controls="chapter-rail"
+            aria-expanded={!sidebarCollapsed}
+            aria-label={sidebarCollapsed ? "Show lesson navigation" : "Hide lesson navigation"}
+            onClick={() => setSidebarCollapsed((collapsed) => !collapsed)}
+          >
+            {sidebarCollapsed ? "Show menu" : "Hide menu"}
+          </button>
+          <aside
+            className="chapter-rail"
+            id="chapter-rail"
+            aria-label="Chapter navigation"
+            hidden={sidebarCollapsed}
+          >
+            <div className="rail-heading">
+              <span className="eyebrow">ECONOMICS · CHAPTER 02</span>
+              <p>Sectors of the<br />Indian Economy</p>
+            </div>
+            <nav>
+              <span className="rail-label">IN THIS LESSON</span>
+              {chapterSections.map((section) => (
+                <a className="chapter-link" href={`#${section.id}`} key={section.id}>
+                  <span>{section.number}</span>
+                  {section.label}
+                </a>
+              ))}
+            </nav>
+            <div className="teacher-note">
+              <span className="teacher-note-icon" aria-hidden="true">✳</span>
+              <p className="eyebrow">TEACHER’S NOTE</p>
+              <p>Begin with a familiar object. Follow its journey before naming the sectors.</p>
+              <span className="note-time">20 MIN · DISCUSSION-READY</span>
+            </div>
+            <div className="rail-footer">
+              <span className="status-dot" />
+              Built for the classroom
+            </div>
+          </aside>
+        </div>
 
         <article className="lesson-content">
           <section className="chapter-hero" id="overview">

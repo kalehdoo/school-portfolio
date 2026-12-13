@@ -233,6 +233,33 @@ summary:focus-visible {
   align-items: start;
 }
 
+.page-grid.is-sidebar-collapsed {
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: clamp(24px, 4vw, 56px);
+}
+
+.chapter-sidebar {
+  min-width: 0;
+}
+
+.chapter-sidebar-toggle {
+  min-height: 36px;
+  margin-bottom: 12px;
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  border-radius: 2px;
+  background: rgba(255, 252, 245, 0.6);
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.chapter-sidebar-toggle:hover,
+.chapter-sidebar-toggle:focus-visible {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
 .chapter-rail {
   position: sticky;
   top: 24px;
@@ -1785,6 +1812,11 @@ summary:focus-visible {
     gap: 32px;
   }
 
+  .page-grid.is-sidebar-collapsed {
+    grid-template-columns: max-content minmax(0, 1fr);
+    gap: 24px;
+  }
+
   .story-card {
     padding-right: 15px;
     padding-left: 15px;
@@ -1884,6 +1916,10 @@ summary:focus-visible {
     width: calc(100% - 32px);
     display: block;
     margin-top: 14px;
+  }
+
+  .chapter-sidebar-toggle {
+    margin-bottom: 10px;
   }
 
   .chapter-rail {
@@ -2353,6 +2389,7 @@ summary:focus-visible {
 
   .topbar,
   .breadcrumb,
+  .chapter-sidebar-toggle,
   .chapter-rail,
   .download-button,
   .project-button,
