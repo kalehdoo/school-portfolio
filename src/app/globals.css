@@ -180,6 +180,35 @@ summary:focus-visible {
   stroke-linejoin: round;
 }
 
+.download-button {
+  min-height: 40px;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 0 13px;
+  border: 1px solid var(--ink);
+  border-radius: 2px;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 700;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.download-button:hover {
+  background: var(--ink);
+  color: var(--surface);
+}
+
+.download-button svg {
+  width: 17px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
 .breadcrumb {
   min-height: 45px;
   padding: 0 clamp(20px, 5vw, 76px);
@@ -572,6 +601,10 @@ summary:focus-visible {
   aspect-ratio: 16 / 9;
   background: #e9e2d3;
   object-fit: contain;
+}
+
+.print-story-poster {
+  display: none;
 }
 
 .story-film figcaption {
@@ -1035,6 +1068,10 @@ summary:focus-visible {
   padding: 22px 24px 17px;
   border: 1px solid var(--border);
   background: var(--surface);
+}
+
+.print-sector-table {
+  display: none;
 }
 
 .comparison-head {
@@ -1813,6 +1850,20 @@ summary:focus-visible {
     font-size: 12px;
   }
 
+  .topbar-actions {
+    gap: 8px;
+  }
+
+  .download-button {
+    width: 40px;
+    justify-content: center;
+    padding: 0;
+  }
+
+  .download-button-label {
+    display: none;
+  }
+
   .projection-exit {
     top: 8px;
     right: 8px;
@@ -2279,5 +2330,172 @@ summary:focus-visible {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     animation-delay: 0ms !important;
+  }
+}
+
+@page {
+  size: A4;
+  margin: 14mm 12mm;
+}
+
+@media print {
+  html {
+    scroll-behavior: auto;
+  }
+
+  body {
+    background: #fff;
+    color: #1f3045;
+    font-size: 10pt;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .topbar,
+  .breadcrumb,
+  .chapter-rail,
+  .download-button,
+  .project-button,
+  .projection-exit,
+  .story-controls,
+  .chart-tabs,
+  .reveal-button {
+    display: none !important;
+  }
+
+  .page-grid {
+    display: block;
+    width: 100%;
+    margin: 0;
+  }
+
+  .lesson-content {
+    width: 100%;
+  }
+
+  .chapter-hero {
+    min-height: 0;
+    padding: 28pt 24pt 48pt;
+    break-inside: avoid;
+  }
+
+  .chapter-hero h1 {
+    font-size: 38pt;
+  }
+
+  .hero-stamp {
+    width: 96px;
+    height: 96px;
+  }
+
+  .opening-note {
+    grid-template-columns: 48px 1fr;
+    padding: 18pt 0;
+  }
+
+  .opening-note > p {
+    font-size: 12pt;
+  }
+
+  .opening-side-note {
+    display: none;
+  }
+
+  .lesson-section {
+    padding: 26pt 0 30pt;
+  }
+
+  .section-heading {
+    gap: 18pt;
+    margin-bottom: 16pt;
+  }
+
+  .section-heading h2,
+  .classroom-heading h2 {
+    font-size: 27pt;
+  }
+
+  .section-intro {
+    font-size: 10pt;
+  }
+
+  .story-card,
+  .value-chain-card,
+  .work-model,
+  .discussion-card,
+  .source-details {
+    break-inside: avoid;
+  }
+
+  .story-stop {
+    opacity: 1;
+    break-inside: avoid;
+  }
+
+  .story-video {
+    display: none;
+  }
+
+  .print-story-poster {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .comparison-card {
+    display: none;
+  }
+
+  .print-sector-table {
+    display: table;
+    width: 100%;
+    margin: 16pt 0;
+    border-collapse: collapse;
+    font-size: 9pt;
+  }
+
+  .print-sector-table caption {
+    padding-bottom: 7pt;
+    font-weight: 700;
+    text-align: left;
+  }
+
+  .print-sector-table th,
+  .print-sector-table td {
+    padding: 6pt 8pt;
+    border: 1px solid #aeb9c4;
+    text-align: left;
+  }
+
+  .print-sector-table thead {
+    background: #edf2f5;
+  }
+
+  .source-details > div,
+  .glossary-row details > p {
+    display: block !important;
+  }
+
+  .source-details summary {
+    font-weight: 700;
+  }
+
+  .glossary-row details {
+    break-inside: avoid;
+  }
+
+  .chapter-footer {
+    break-inside: avoid;
+  }
+
+  h2,
+  h3 {
+    break-after: avoid;
+  }
+
+  a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 8pt;
+    overflow-wrap: anywhere;
   }
 }
